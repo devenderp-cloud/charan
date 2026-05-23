@@ -1,0 +1,235 @@
+export default function GunaTechLandingPage() {
+  return (
+    <div className="min-h-screen bg-black text-white font-sans">
+      {/* Header */}
+      <header className="flex items-center justify-between px-8 py-6 border-b border-gray-800">
+        <div>
+          <h1 className="text-3xl font-bold tracking-wide">Guna Technologies</h1>
+          <p className="text-sm text-gray-400">gunatech.in</p>
+        </div>
+
+        <nav className="hidden md:flex gap-8 text-gray-300 font-medium">
+          <a href="#" className="hover:text-cyan-400 transition">Home</a>
+          <a href="#about" className="hover:text-cyan-400 transition">About Us</a>
+          <a href="#services" className="hover:text-cyan-400 transition">Services</a>
+          <a href="#portfolio" className="hover:text-cyan-400 transition">Portfolio</a>
+          <a href="#technologies" className="hover:text-cyan-400 transition">Technologies</a>
+          <a href="#contact" className="hover:text-cyan-400 transition">Contact Us</a>
+        </nav>
+      </header>
+
+      {/* Hero Section */}
+      <section className="px-8 py-24 text-center max-w-6xl mx-auto">
+        <div className="inline-block px-4 py-2 rounded-full border border-cyan-500 text-cyan-400 mb-6 text-sm">
+          Welcome to Guna Technologies
+        </div>
+
+        <h2 className="text-5xl md:text-7xl font-extrabold leading-tight mb-6">
+          Build Modern <br />
+          Digital Solutions
+        </h2>
+
+        <p className="text-2xl text-cyan-400 font-semibold mb-4">
+          Tech For Growth
+        </p>
+
+        <p className="text-gray-400 max-w-2xl mx-auto text-lg leading-relaxed mb-10">
+          We create modern websites, scalable web applications, AI-powered tools,
+          and digital solutions that help businesses grow faster in the digital world.
+        </p>
+
+        <div className="flex flex-col md:flex-row gap-4 justify-center">
+          <button className="px-8 py-4 rounded-2xl bg-cyan-500 hover:bg-cyan-400 transition text-black font-bold shadow-lg">
+            Get Started
+          </button>
+
+          <button className="px-8 py-4 rounded-2xl border border-gray-700 hover:border-cyan-500 transition">
+            View Services
+          </button>
+        </div>
+      </section>
+
+      {/* Services */}
+      <section id="services" className="px-8 py-20 bg-white text-black">
+        <div className="max-w-7xl mx-auto">
+          <div className="text-center mb-16">
+            <p className="text-cyan-600 font-semibold uppercase tracking-widest mb-3">
+              What We Do
+            </p>
+            <h3 className="text-5xl font-bold mb-4">Our Services</h3>
+          </div>
+
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-8">
+            {[
+              "Web Development",
+              "Mobile App Development",
+              "E-Commerce Solutions",
+              "Cloud Services",
+              "Digital Marketing",
+              "Support & Maintenance",
+              "Network Services",
+              "Software Services",
+              "System Integration",
+              "Facility Management",
+              "On-Site Comprehensive Services",
+              "AMC Support",
+            ].map((service) => (
+              <div
+                key={service}
+                className="bg-gray-50 border border-gray-200 rounded-3xl p-8 hover:shadow-2xl hover:-translate-y-2 transition duration-300"
+              >
+                <div className="w-16 h-16 rounded-2xl bg-cyan-500 mb-6 flex items-center justify-center text-white text-2xl font-bold">
+                  G
+                </div>
+
+                <h4 className="text-2xl font-semibold mb-4">{service}</h4>
+
+                <p className="text-gray-600 leading-relaxed">
+                  Professional and reliable solutions tailored for modern business growth.
+                </p>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* About */}
+      <section id="about" className="px-8 py-24">
+        <div className="max-w-5xl mx-auto text-center">
+          <h3 className="text-4xl font-bold mb-6">Why Choose Us?</h3>
+
+          <p className="text-gray-400 text-lg leading-relaxed mb-8">
+            Guna Technologies focuses on innovation, performance, and customer success.
+            We help startups and businesses build strong digital identities with modern technology.
+          </p>
+
+          <div className="bg-gray-950 border border-gray-800 rounded-3xl p-8 mb-12 max-w-3xl mx-auto">
+            <h4 className="text-3xl font-bold text-cyan-400 mb-6">Founder Details</h4>
+
+            <div className="space-y-4 text-lg text-gray-300">
+              <p>
+                <span className="font-semibold text-white">Name:</span> P.Devender
+              </p>
+
+              <p>
+                <span className="font-semibold text-white">Email:</span> devender.p19@gmail.com
+              </p>
+
+              <p>
+                <span className="font-semibold text-white">Phone:</span> +91 9966696370
+              </p>
+            </div>
+          </div>
+
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+            <div className="border border-gray-800 rounded-3xl p-8 bg-gray-950">
+              <h4 className="text-5xl font-bold text-cyan-400 mb-4">50+</h4>
+              <p className="text-gray-400">Projects Delivered</p>
+            </div>
+
+            <div className="border border-gray-800 rounded-3xl p-8 bg-gray-950">
+              <h4 className="text-5xl font-bold text-cyan-400 mb-4">24/7</h4>
+              <p className="text-gray-400">Support Available</p>
+            </div>
+
+            <div className="border border-gray-800 rounded-3xl p-8 bg-gray-950">
+              <h4 className="text-5xl font-bold text-cyan-400 mb-4">100%</h4>
+              <p className="text-gray-400">Client Satisfaction</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* CTA */}
+      <section className="px-8 py-24 bg-cyan-500 text-black text-center">
+        <div className="max-w-4xl mx-auto">
+          <h3 className="text-5xl font-extrabold mb-6">
+            Ready to Grow Your Business?
+          </h3>
+
+          <p className="text-xl mb-10 font-medium">
+            Let’s build something amazing together.
+          </p>
+
+          <button className="px-10 py-4 rounded-2xl bg-black text-white font-bold hover:scale-105 transition-transform">
+            Contact Us
+          </button>
+        </div>
+      </section>
+
+      {/* Footer */}
+      <footer
+        id="contact"
+        className="px-8 py-16 bg-black border-t border-gray-800"
+      >
+        <div className="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10">
+          <div>
+            <h3 className="text-3xl font-bold mb-3">Guna Technologies</h3>
+            <p className="text-cyan-400 font-semibold mb-4">Tech For Growth</p>
+            <p className="text-gray-400 leading-relaxed">
+              We deliver innovative technology solutions that empower businesses and drive growth.
+            </p>
+          </div>
+
+          <div>
+            <h4 className="text-xl font-semibold mb-5">Quick Links</h4>
+            <ul className="space-y-3 text-gray-400">
+              <li>Home</li>
+              <li>About Us</li>
+              <li>Services</li>
+              <li>Portfolio</li>
+              <li>Technologies</li>
+              <li>Contact Us</li>
+            </ul>
+          </div>
+
+          <div>
+            <h4 className="text-xl font-semibold mb-5">Our Services</h4>
+            <ul className="space-y-2 text-gray-400 text-sm">
+              <li>Web Development</li>
+              <li>Mobile App Development</li>
+              <li>Cloud Services</li>
+              <li>Digital Marketing</li>
+              <li>Network Services</li>
+              <li>Software Services</li>
+              <li>System Integration</li>
+              <li>AMC Support</li>
+            </ul>
+          </div>
+
+          <div>
+            <h4 className="text-xl font-semibold mb-5">Contact Us</h4>
+            <div className="space-y-4 text-gray-400">
+              <p>Hyderabad, Telangana, India</p>
+              <p>devender.p19@gmail.com</p>
+              <p>+91 9966696370</p>
+            </div>
+          </div>
+        </div>
+
+        <div className="max-w-7xl mx-auto mt-14 border border-gray-800 rounded-3xl p-8 grid grid-cols-1 md:grid-cols-3 gap-8 text-center">
+          <div>
+            <p className="text-cyan-400 font-semibold mb-2">Founder</p>
+            <h4 className="text-2xl font-bold">P.Devender</h4>
+            <p className="text-gray-400 mt-2">devender.p19@gmail.com</p>
+            <p className="text-gray-400">9966696370</p>
+          </div>
+
+          <div>
+            <p className="text-cyan-400 font-semibold mb-2">Co-Founder</p>
+            <h4 className="text-2xl font-bold">M.Kiran Kumar</h4>
+          </div>
+
+          <div>
+            <p className="text-cyan-400 font-semibold mb-2">Web Developer</p>
+            <h4 className="text-2xl font-bold">Sricharan</h4>
+          </div>
+        </div>
+
+        <div className="text-center text-gray-500 mt-10 border-t border-gray-800 pt-6">
+          © 2024 Guna Technologies. All Rights Reserved.
+        </div>
+      </footer>
+    </div>
+  );
+}
